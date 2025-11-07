@@ -1,0 +1,7 @@
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#326CE5" rx="20"/>
+  <path d="M100 60 L130 75 L130 105 L100 120 L70 105 L70 75 Z" fill="#FFFFFF" opacity="0.9"/>
+  <path d="M100 80 L130 95 L130 125 L100 140 L70 125 L70 95 Z" fill="#FFFFFF" opacity="0.7"/>
+  <text x="100" y="170" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">Kubernetes</text>
+</svg>
+
